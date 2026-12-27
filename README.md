@@ -2,6 +2,10 @@
 
 Pinch to zoom in any Mac app, including the ones that ignore it, like Claude and most other Electron apps.
 
+<img src="docs/demo.gif" width="600" alt="Pinching over an app with tiny text enlarges it around the pointer, scrolling moves the view, and pinching back returns to normal">
+
+This is an animation, because screen recordings don't show the zoom.
+
 <img src="docs/panel.png" width="300" alt="Pinch's settings, where you choose whether pinching zooms the screen or the app">
 
 Put the pointer on what you want to see and pinch. The whole screen zooms in around it, up to 12×. Scroll with two fingers to move around. Moving the pointer doesn't move the view, so you can click and type as usual. To zoom back out, pinch or double-tap with two fingers.
